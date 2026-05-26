@@ -256,7 +256,7 @@ exports.getGeorgiaBirds = secureOnCall({ secrets: [EBIRD_API_KEY], timeoutSecond
     try {
         await _syncGeorgiaBirdsCore();
 
-        // Fetch and return the list (to maintain backward compatibility with client expectations)
+        // Fetch and return the list (to maintain backward compatibility wit client expectations)
         // This is where the function touches Firestore documents/collections for the requested action.
         const cacheDoc = await db.collection("ebird_ga_cache").doc("data").get();
         const birdIds = cacheDoc.data()?.birdIds || [];
