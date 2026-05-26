@@ -59,6 +59,52 @@ A fully-featured social hub with threaded discussions, saved posts, and an autom
 
 ---
 
+# 🏗 System Architecture
+
+![System Architecture](documents/diagrams/system_architecture.png)
+
+ChirpDex follows a **layered architecture**:
+Android App → Firebase Auth → Cloud Functions → AI Pipeline → Storage → Firestore → Feature Systems
+
+---
+
+# 🔄 Core System Flows
+
+## 🤖 AI Identification Flow
+![AI Flow](documents/diagrams/ai_identification_flow.png)
+
+## 📤 Upload Identification Flow
+![Upload Flow](documents/diagrams/upload_flow.png)
+
+## 🌍 Near Me Flow
+![Near Me Flow](documents/diagrams/near_me_flow.png)
+
+## 💬 Forum Flow
+![Forum Flow](documents/diagrams/forum_flow.png)
+
+---
+
+# 🗄 Database Architecture
+
+## 🔷 Core Data Model
+![Core ERD](documents/database/Main_ERD-core_app_tables.png)
+
+## 🛡 Moderation & Forum Data
+![Moderation ERD](documents/database/ERD-moderation_forum_archive.png)
+
+---
+
+# 🔁 End-to-End System Flow
+1. User captures or uploads image
+2. Anti-cheat validation runs
+3. Cloud Functions validate and route request
+4. AI pipeline processes image (In-house + OpenAI fallback)
+5. Result verified with bird dataset (eBird)
+6. Data stored in Firebase Storage & Firestore
+7. System updates collection, sightings, and user stats
+
+---
+
 # 🧑‍💻 Setup Instructions
 
 ```bash
@@ -66,7 +112,7 @@ git clone https://github.com/DominiqueSolomon/ChirpDex.git
 ```
 
 1. Open in Android Studio.
-2. Add your own `google-services.json` to the `/app` folder (Excluded from repository for security).
+2. Add your own `google-services.json` to the `/app` folder.
 3. Sync Gradle and build.
 
 ---
@@ -80,5 +126,5 @@ Unauthorised reproduction, modification, or commercial use is strictly prohibite
 ---
 
 ## 📌 Contact
-Developed by **Dominique Solomon** as a Senior Capstone Project.
+Developed by **Dominique Solomon**.
 For inquiries, please reach out via GitHub.
