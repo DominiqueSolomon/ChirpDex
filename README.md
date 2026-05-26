@@ -105,6 +105,47 @@ Android App → Firebase Auth → Cloud Functions → AI Pipeline → Storage �
 
 ---
 
+# 📱 User Guide
+
+### Capture Bird
+* Open camera
+* Take photo
+* Wait for identification
+
+### Save Bird
+* Confirm result
+* Add to collection
+
+### View Collection
+* Browse BirdDex grid
+
+### Near Me
+* Explore nearby bird sightings on the map
+
+### Forum
+* Create posts
+* Reply to discussions
+* Save posts
+* Report content
+
+---
+
+# 📁 Project Structure
+
+```text
+app/
+├── Activities
+├── Fragments
+├── API services
+├── Firebase manager
+└── UI adapters
+
+documents/
+└── diagrams/
+```
+
+---
+
 # 🧑‍💻 Setup Instructions
 
 ```bash
@@ -125,6 +166,9 @@ Unauthorised reproduction, modification, or commercial use is strictly prohibite
 
 ---
 
+## 📌 Notes
+This documentation reflects the current implemented system architecture and workflows as of the 2024 Capstone conclusion.
+
 ## 📌 Contact
-Developed by **Dominique Solomon**.
+Developed by **Dominique Solomon** and the ChirpDex team.
 For inquiries, please reach out via GitHub.
